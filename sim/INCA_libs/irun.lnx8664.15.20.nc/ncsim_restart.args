@@ -1,0 +1,44 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+-INPUT
+"@source /home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/files/tcl/uvm_sim.tcl"
++incdir+../bench/ahb_interface
++incdir+../bench/ahb_top
++incdir+../bench/ahb_env
++incdir+../bench/ahb_agent
++incdir+../bench/ahb_seq
++incdir+../bench/ahb_test
+-uvmhome
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d
+-sv_lib
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/64bit/libuvmpli.so
+-COVTEST
+ahb_wrap_test
+-COVWORKDIR
+cov_work
+-COVOVERWRITE
++UVM_TESTNAME=ahb_wrap_test
+-MESSAGES
+-RUN
+-SV_LIB
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/64bit/libuvmdpi.so
++EMGRLOG
+irun.log
+-XLSTIME
+1770973576
+-XLKEEP
+-XLMODE
+./INCA_libs/irun.lnx8664.15.20.nc
+-RUNMODE
+-CDSLIB
+./INCA_libs/irun.lnx8664.15.20.nc/cds.lib
+-HDLVAR
+./INCA_libs/irun.lnx8664.15.20.nc/hdl.var
+-XLNAME
+irun
+-XLVERSION
+"TOOL:	irun(64)	15.20-s086"
+-XLNAME
+./INCA_libs/irun.lnx8664.15.20.nc/ra01_30878

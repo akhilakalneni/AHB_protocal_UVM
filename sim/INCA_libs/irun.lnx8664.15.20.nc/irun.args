@@ -1,0 +1,28 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+-sv
+-uvm
+-access
++rwc
++incdir+../bench/ahb_interface
++incdir+../bench/ahb_top
++incdir+../bench/ahb_env
++incdir+../bench/ahb_agent
++incdir+../bench/ahb_seq
++incdir+../bench/ahb_test
+../bench/ahb_top/ahb_package.sv
+../bench/ahb_interface/ahb_interface.sv
+-coverage
+all
+-covtest
+ahb_test
+-covworkdir
+cov_work
+-covoverwrite
+../rtl/ahb_rtl.sv
+../bench/ahb_top/ahb_top.sv
+-timescale
+1ns/1ps
++UVM_TESTNAME=ahb_test

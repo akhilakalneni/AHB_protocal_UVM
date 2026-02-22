@@ -1,0 +1,19 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+-uvmhome
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d
+-sv_lib
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/64bit/libuvmpli.so
+-COVERAGE
+all
+-COVTEST
+ahb_test
+-COVWORKDIR
+cov_work
+-COVOVERWRITE
++UVM_TESTNAME=ahb_test
+-MESSAGES
+-SV_LIB
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/64bit/libuvmdpi.so

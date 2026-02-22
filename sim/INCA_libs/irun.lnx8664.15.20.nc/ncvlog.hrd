@@ -1,0 +1,23 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
+-sv
+-INCDIR
+../bench/ahb_interface
+-INCDIR
+../bench/ahb_top
+-INCDIR
+../bench/ahb_env
+-INCDIR
+../bench/ahb_agent
+-INCDIR
+../bench/ahb_seq
+-INCDIR
+../bench/ahb_test
+-I_INCDIR
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/sv/src
+-DEFINE
+USE_PARAMETERIZED_WRAPPER
+-I_INCDIR
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv

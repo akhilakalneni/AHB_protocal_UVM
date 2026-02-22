@@ -1,0 +1,30 @@
+//
+// File created by:  irun
+// Do not modify this file
+//
++incdir+../bench/ahb_interface
++incdir+../bench/ahb_top
++incdir+../bench/ahb_env
++incdir+../bench/ahb_agent
++incdir+../bench/ahb_seq
++incdir+../bench/ahb_test
+-loadpli
+/home/install/INCISIVE152/tools/methodology/UVM/CDNS-1.1d/additions/sv/lib/64bit/libuvmpli.so:uvm_pli_boot
+-ACCESS
++rwc
+-COVERAGE
+all
+-timescale
+1ns/1ps
++UVM_TESTNAME=ahb_test
+-MESSAGES
+-XLMODE
+./INCA_libs/irun.lnx8664.15.20.nc
+-RUNMODE
+-CDSLIB
+./INCA_libs/irun.lnx8664.15.20.nc/cds.lib
+-HDLVAR
+./INCA_libs/irun.lnx8664.15.20.nc/hdl.var
+-WORK
+worklib
+-HASXLMODE
